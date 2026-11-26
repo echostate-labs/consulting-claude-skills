@@ -1,6 +1,16 @@
 # Consulting Partner
 
 One skill for consulting work. It reads the request, picks the right mode, packages the result, and does not return it until it passes a partner-style review.
+## Install in two minutes
+
+1. [Download consulting-partner.zip](https://github.com/echostate-labs/consulting-claude-skills/releases/latest/download/consulting-partner.zip).
+2. In Claude, open **Customize > Skills** and upload the zip.
+3. Start a chat and say "set up consulting partner", or just ask for a piece of consulting work.
+
+No account, key or configuration is needed. Skills must be switched on in your Claude settings.
+
+Using Claude Code? Copy the `skills/consulting-partner` folder from this repository into your own skills folder.
+
 
 ## What it does
 
