@@ -1,0 +1,9 @@
+{
+  "name": "echostate-consulting-partner",
+  "displayName": "Consulting Partner",
+  "description": "One skill that routes consulting work to eight modes, packages it as an email, white paper or deck, and runs a partner-style review before returning it.",
+  "version": "1.0.0",
+  "author": { "name": "EchoState Labs" },
+  "license": "MIT",
+  "keywords": ["consulting", "strategy", "business-case", "storyline", "proposal", "review"]
+}
